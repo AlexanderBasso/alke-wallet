@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alke Wallet - Realizar Depósito</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="menu.html">← Volver al Menú</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Cargar Fondos a tu Cuenta</h2>
+        <p>Tu saldo actual simulado estará disponible en el menú principal.</p>
+
+        <form action="menu.html" method="POST">
+          <div>
+            <label for="deposit-amount">Monto a Depositar ($):</label>
+            <input
+              type="number"
+              id="deposit-amount"
+              min="1"
+              required
+              placeholder="Ej: 10000"
+            />
+          </div>
+
+          <div>
+            <label for="payment-method">Medio de Pago:</label>
+            <select id="payment-method" required>
+              <option value="">Selecciona una opción</option>
+              <option value="debito">Tarjeta de Débito</option>
+              <option value="credito">Tarjeta de Crédito</option>
+              <option value="transferencia">Transferencia Bancaria</option>
+            </select>
+          </div>
+
+          <button type="submit">Realizar Depósito</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Alke Wallet. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+  </body>
+</html>

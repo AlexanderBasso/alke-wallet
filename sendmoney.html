@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alke Wallet - Enviar Dinero</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="menu.html">← Volver al Menú</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Transferir Fondos</h2>
+        <form action="transactions.html" method="POST">
+          <div>
+            <label for="search-contact">Buscar Contacto:</label>
+            <input
+              type="text"
+              id="search-contact"
+              required
+              placeholder="Nombre del contacto"
+            />
+          </div>
+
+          <div>
+            <label for="amount">Monto a Enviar ($):</label>
+            <input
+              type="number"
+              id="amount"
+              min="1"
+              required
+              placeholder="Ej: 5000"
+            />
+          </div>
+
+          <button type="submit">Enviar Dinero</button>
+        </form>
+      </section>
+
+      <section>
+        <h3>Mis Contactos Agendados</h3>
+        <ul>
+          <li>Juan Pérez - Cuenta RUT</li>
+          <li>María López - Cuenta Corriente</li>
+          <li>Carlos Muñoz - Cuenta Vista</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Alke Wallet. Todos los derechos reservados.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
